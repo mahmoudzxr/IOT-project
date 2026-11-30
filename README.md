@@ -1,5 +1,8 @@
 <div align="center">
 
+<img src="docs/banner.jpg" alt="GrowVision Smart IoT Greenhouse Monitoring Banner" width="100%" />
+
+
 # GrowVision | منصة مراقبة الصوب الزراعية الذكية (IoT)
 
 **نظام متكامل لمراقبة وتحليل بيئة الصوب الزراعية لحظياً — Full-Stack ESP32 + MQTT + Django + Next.js IoT Monitoring Platform**
